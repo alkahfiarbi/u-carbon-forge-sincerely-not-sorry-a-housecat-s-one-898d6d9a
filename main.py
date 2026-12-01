@@ -9,9 +9,8 @@ to /output/entry.txt. Standard library only, no network.
 import os
 
 SENTENCE = (
-    "I'm sorry your coffee drowned the keyboard, but you parked a warm, "
-    "steaming cup on the exact sunny square I nap on every afternoon, "
-    "so I took it as room service."
+    "I'm sorry your coffee drowned the keyboard, but you parked a warm "
+    "cup on the sunny square where I nap, so I took it as room service."
 )
 
 
